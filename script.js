@@ -1,7 +1,7 @@
 function editLinks() {
   return {
     twitter: "https://x.com/the_naughtyelf",
-    pumpfun: "https://pump.fun/"
+    pumpfun: "https://pump.fun/coin/7JJ8LQt5efNmR7tgMX2BWr1LzjF2YXSjYfdwd6DYpump"
   };
 }
 
