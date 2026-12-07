@@ -1,6 +1,6 @@
 function editLinks() {
   return {
-    twitter: "https://x.com/",
+    twitter: "https://x.com/the_naughtyelf",
     pumpfun: "https://pump.fun/"
   };
 }
